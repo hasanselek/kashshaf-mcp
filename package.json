@@ -1,0 +1,20 @@
+{
+  "name": "kashshaf-mcp",
+  "version": "1.1.0",
+  "description": "MCP server for al-Kashshaf classical Arabic corpus search",
+  "type": "module",
+  "bin": {
+    "kashshaf-mcp": "server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "arabic",
+    "islamic-studies",
+    "corpus",
+    "kashshaf"
+  ]
+}
