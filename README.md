@@ -1,6 +1,6 @@
 # Kashshaf MCP
 
-[al-Kashshāf](https://kashshaf.com) klasik Arapça korpüsü için MCP sunucusu.
+[al-Kashshāf](https://kashshaf.com) klasik Arapça korpusu için MCP sunucusu.
 Tek dosya, bağımlılık yok, Node 18+ ile çalışır.
 
 **Korpüs:** 7.199 eser, ~991 milyon kelime, 1930'dan önce vefat etmiş müellifler
